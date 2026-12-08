@@ -20,7 +20,7 @@ Os algoritmos numéricos foram implementados explicitamente. NumPy e Matplotlib 
 | Situação-problema | Método | Código | Rotina principal | Estado |
 |---|---|---|---|---|
 | Resolver um sistema linear geral e inverter matrizes | Decomposição LU | [`Inversão_por_LU.ipynb`](SALA/Inversão_por_LU.ipynb) | Substituição progressiva/regressiva e cálculo de inversa | Executável |
-| Resolver sistemas tridiagonais de condução 1D | Algoritmo de Thomas | [`PPC_3.ipynb`](PPC%203/PPC_3.ipynb) | `thomas_algorithm()` | PPC concluído |
+| Resolver sistemas tridiagonais de condução 1D | Algoritmo de Thomas | [`PPC_3.ipynb`](<PPC 3/PPC_3.ipynb>) | `thomas_algorithm()` | PPC concluído |
 
 ### Raízes de equações e polinômios
 
