@@ -20,7 +20,8 @@ Onde:
 1. **Simetria / Isolamento ($x = 0$):** Fluxo radiativo/convectivo nulo (Condição Adiabática).
    $$\left. \frac{\partial T}{\partial x} \right|_{x=0} = 0$$
 2. **Convecção ($x = L$):** Troca térmica com fluido externo a temperatura $T_{\infty}$ e coeficiente de convecção $h$.
-   $$-k \left. \frac{\partial T}{\partial x} \right|_{x=L} = h (T(L, t) - T_{\infty})$$
+
+$$-k \left. \frac{\partial T}{\partial x} \right|_{x=L} = h (T(L, t) - T_{\infty})$$
 
 ---
 
