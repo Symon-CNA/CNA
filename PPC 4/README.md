@@ -30,11 +30,3 @@ Ambos os métodos utilizam o mesmo procedimento de busca unidimensional baseado 
 * **Python 3**
 * **NumPy:** Manipulação matricial e operações vetoriais
 * **Matplotlib / SciPy:** Visualização de dados e análise numérica
-
----
-
-## ✒️ Autor
-
-* **Symon Souza da Silva** — Matrícula: 242004312  
-* Universidade de Brasília (UnB) — Faculdade de Tecnologia (FT)  
-* Departamento de Engenharia Mecânica (ENM)
