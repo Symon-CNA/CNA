@@ -31,8 +31,8 @@ O trabalho abrange desde a validação numérica do algoritmo até a análise f�
 O script principal é estruturado em orientações funcionais e de classes:
 
 - **`BairstowSolver` (Classe):**
-  - `bairstow_step(a, r, s)`: Executa o passo iterativo do Newton-Raphson para ajustar os coeficientes $(r, s)$ do divisor quadrático $D(x) = x^2 - rx - s$.
-  - `solve(a, r0, s0)`: Realiza a deflação polinomial iterativa até extrair todas as raízes do polinômio.
+- **`bairstow_step(a, r, s)`: Executa o passo iterativo do Newton-Raphson para ajustar os coeficientes $(r, s)$ do divisor quadrático $D(x) = x^2 - rx - s$.**
+- **`solve(a, r0, s0)`: Realiza a deflação polinomial iterativa até extrair todas as raízes do polinômio.**
 - **`validate_solver()`:** Função de validação com o polinômio de 7ª ordem $P(x) = (x+3)(x+1)(x-2)(x-4)(x+5)(x^2 - 2x + 5)$.
 - **`analyze_dynamic_system()`:** Resolve o polinômio da APC2:
   $$P(\lambda) = 2.0\lambda^4 + 0.9\lambda^3 + 7.16\lambda^2 + 0.9\lambda + 2.0 = 0$$
